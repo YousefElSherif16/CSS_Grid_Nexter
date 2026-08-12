@@ -1,0 +1,80 @@
+.gallery {
+    background-color: $color-grey-light-1;
+    grid-column: full-start / full-end;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(7, 5vw);
+    grid-template-areas: 
+    "img1 img1 img2 img2 img2 img3 img4 img4"
+    "img1 img1 img2 img2 img2 img3 img4 img4"
+    "img5 img5 img2 img2 img2 img8 img8 img9"
+    "img5 img5 img6 img6 img7 img8 img8 img9"
+    "img5 img5 img6 img6 img13 img13 img13 img9"
+    "img10 img11 img11 img12 img13 img13 img13 img14"
+    "img10 img11 img11 img12 img13 img13 img13 img14";
+
+    gap: 1.5rem;
+    padding: 1.5rem;
+
+    .gallery__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .gallery__img--1{
+        grid-area: img1;
+    }
+
+    .gallery__img--2{
+        grid-area: img2;
+    }
+
+    .gallery__img--3{
+        grid-area: img3;
+    }
+
+    .gallery__img--4{
+        grid-area: img4;
+    }
+
+    .gallery__img--5{
+        grid-area: img5;
+    }
+
+    .gallery__img--6{
+        grid-area: img6;
+    }
+
+    .gallery__img--7{
+        grid-area: img7;
+    }
+
+    .gallery__img--8{
+        grid-area: img8;
+    }
+
+    .gallery__img--9{
+        grid-area: img9;
+    }
+
+    .gallery__img--10{
+        grid-area: img10;
+    }
+
+    .gallery__img--11{
+        grid-area: img11;
+    }
+
+    .gallery__img--12{
+        grid-area: img12;
+    }
+
+    .gallery__img--13{
+        grid-area: img13;
+    }
+
+    .gallery__img--14{
+        grid-area: img14;
+    }
+}

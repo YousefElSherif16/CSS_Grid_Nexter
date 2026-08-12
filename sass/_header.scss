@@ -1,0 +1,79 @@
+.header {
+    background-image: linear-gradient(rgba($color-secondary, 0.92), rgba($color-secondary, 0.92)), url("../img/hero.jpeg");
+    grid-column: full-start / col-end 6;
+
+    display: grid;
+    grid-template-rows: 1fr min-content minmax(6rem, min-content) 1fr;
+    grid-template-columns: minmax(min-content, max-content);
+    background-size: cover;
+    background-position: center;
+    row-gap: 1.5rem;
+    padding: 8rem;
+    padding-top: 4rem;
+
+    @media only screen and (max-width: $pb-large) {
+        grid-row: 2 / 3;
+        padding: 5rem;
+    }
+
+    @media only screen and (max-width: $pb-medium) {
+        grid-column: full-start / full-end;
+    }
+
+
+    .logo {
+        height: 3rem;
+        color: $color-primary;
+        justify-self: center;
+
+    }
+
+    .heading-1 {
+        font-size: 1.5rem;
+        font-family: $font-display;
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+        color: $color-primary;
+    }
+
+    .heading-2 {
+        font-size: 4rem;
+        font-family: $font-display;
+        margin-bottom: 2rem;
+        color: $color-grey-light-1;
+
+    }
+
+    .divider {
+        display: grid;
+        grid-template-columns: 1fr max-content 1fr;
+        column-gap: 1.5rem;
+        color: $color-grey-light-2;
+        justify-items: center;
+        align-items: center;
+        font-size: 1.5rem;
+
+
+        &::before, &::after {
+            content: "";
+            display: block;
+            height: 1px;
+            width: 100%;
+            background-color: $color-grey-light-2;
+        }
+    }
+
+    .brands {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 3rem;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .brands__img {
+        max-height: 2.5rem;
+        max-width: 100%;
+        opacity: 0.7;
+    }
+}
